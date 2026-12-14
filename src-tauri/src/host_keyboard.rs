@@ -422,8 +422,8 @@ mod native {
         io::Write,
         process::{Command, Stdio},
     };
-    const MATCH: &str =
-        r#"{"VendorID":3141,"ProductID":32778,"PrimaryUsagePage":1,"PrimaryUsage":6}"#;
+    // USB AK820 Pro boards: PID 0x8009 (32777) and 0x800A (32778).
+    const MATCH: &str = r#"[{"VendorID":3141,"ProductID":32777,"PrimaryUsagePage":1,"PrimaryUsage":6},{"VendorID":3141,"ProductID":32778,"PrimaryUsagePage":1,"PrimaryUsage":6}]"#;
     #[link(name = "ApplicationServices", kind = "framework")]
     extern "C" {
         fn AXIsProcessTrusted() -> bool;
