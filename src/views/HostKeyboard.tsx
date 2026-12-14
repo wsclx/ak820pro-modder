@@ -34,7 +34,7 @@ export function HostKeymap() {
     finally { setBusy(false); }
   }
   return <div className="space-y-5">
-    <PageHeader title="Key remapping on this Mac" description="For the USB AK820 Pro (0C45:800A). Changes affect this keyboard on this Mac." />
+    <PageHeader title="Key remapping on this Mac" description="For the USB AK820 Pro (0C45:8009 or 0C45:800A). Changes affect this keyboard on this Mac." />
     <p className="text-sm text-fg-2">macOS forgets these mappings after unplugging or restarting. Reapply here when needed. Fn combinations and the knob are handled inside the keyboard and cannot be remapped through this Mac fallback. Key names are physical HID positions; typed characters follow your Mac input language.</p>
     {error && <ErrorBanner>{error}</ErrorBanner>}
     {notice && <p role="status" className="text-sm text-good">{notice}</p>}
